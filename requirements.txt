@@ -1,0 +1,7 @@
+earthengine-api
+geemap
+numpy
+pandas
+imbalanced-learn
+scikit-learn
+joblib
